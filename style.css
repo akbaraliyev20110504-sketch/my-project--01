@@ -1,0 +1,187 @@
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: #f4efe6;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f2e24;
+    color: white;
+    padding: 15px 30px;
+}
+
+.nav {
+    display: flex;
+    gap: 15px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.nav a:hover {
+    color: #e0a96d;
+}
+
+/* Fon rasm */
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(31, 46, 36, 0.7)), 
+                      url('https://unsplash.com');
+    background-size: cover;
+    background-color: #1f2e24;
+    background-position: center;
+    color: white;
+    padding: 100px 40px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin: 0 0 10px 0;
+}
+
+.hero p {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Galereya */
+.galereya-qism {
+    padding: 30px 40px;
+}
+
+.sarlavha {
+    margin-bottom: 20px;
+    color: #1f2e24;
+}
+
+/* ::after chiziqcha */
+.sarlavha::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 3px;
+    background-color: #2e6f40;
+    margin-top: 5px;
+}
+
+.galereya {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.quti {
+    position: relative;
+    background-color: white;
+    border-radius: 6px;
+    overflow: hidden;
+    width: 24%;
+}
+
+.quti img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+}
+
+.quti p {
+    padding: 10px;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.quti:hover {
+    outline: 2px solid #2e6f40;
+}
+
+/* Position absolute */
+.belgi {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background-color: #2e6f40;
+    color: white;
+    padding: 3px 7px;
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+    border-radius: 4px;
+}
+
+/* Forma */
+.aloqa {
+    padding: 30px 40px;
+    background-color: #e5dec9;
+    text-align: center;
+}
+
+input {
+    padding: 8px;
+    border: 1px solid #999;
+    border-radius: 4px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2e6f40;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: #1f2e24;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2e6f40;
+}
+
+/* Position fixed */
+.tepa {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    background-color: #2e6f40;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: #1f2e24;
+    color: white;
+    padding: 15px 40px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Fon rasm */
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(31, 46, 36, 0.7)), 
+                      url('https://loremflickr.com');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 40px;
+    background-color: blue;
+}
